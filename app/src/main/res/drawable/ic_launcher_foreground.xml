@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Jar Lid (Mint Green) -->
+    <path
+        android:fillColor="#5FE39D"
+        android:pathData="M34,25 h40 a4,4 0 0,1 4,4 v4 a4,4 0 0,1 -4,4 h-40 a4,4 0 0,1 -4,-4 v-4 a4,4 0 0,1 4,-4 z" />
+
+    <!-- Jar Body (Cream Off-White) -->
+    <path
+        android:fillColor="#FAF6E9"
+        android:pathData="M34,38 h40 c5,0 9,4 10,9 v18 c0,6 -5,11 -11,11 h-38 c-6,0 -11,-5 -11,-11 v-18 c1,-5 5,-9 10,-9 z" />
+
+    <!-- Barcode Corner Brackets (Mint Green) -->
+    <path
+        android:fillColor="#5FE39D"
+        android:pathData="M33,45 h6 v2 h-4 v4 h-2 v-6 z" />
+    <path
+        android:fillColor="#5FE39D"
+        android:pathData="M75,45 h-6 v2 h4 v4 h2 v-6 z" />
+    <path
+        android:fillColor="#5FE39D"
+        android:pathData="M33,67 h6 v-2 h-4 v-4 h-2 v6 z" />
+    <path
+        android:fillColor="#5FE39D"
+        android:pathData="M75,67 h-6 v-2 h4 v-4 h2 v6 z" />
+
+    <!-- Barcode Stripes (Dark Forest Green) -->
+    <path
+        android:fillColor="#0B3520"
+        android:pathData="M41,48 h2 v16 h-2 z
+                          M45,48 h3 v16 h-3 z
+                          M50,48 h2 v16 h-2 z
+                          M54,48 h1 v16 h-1 z
+                          M57,48 h3 v16 h-3 z
+                          M62,48 h2 v16 h-2 z
+                          M66,48 h1 v16 h-1 z" />
+
+    <!-- Clock Badge Outer Mint Ring -->
+    <path
+        android:fillColor="#5FE39D"
+        android:pathData="M72,68 m-15,0 a15,15 0 1,1 30,0 a15,15 0 1,1 -30,0" />
+
+    <!-- Clock Badge Inner Cream Circle -->
+    <path
+        android:fillColor="#FAF6E9"
+        android:pathData="M72,68 m-11,0 a11,11 0 1,1 22,0 a11,11 0 1,1 -22,0" />
+
+    <!-- Clock Hands (Dark Forest Green) -->
+    <path
+        android:fillColor="#0B3520"
+        android:pathData="M71,61 h2 v8 h5 v2 h-7 v-10 z" />
+
+    <!-- Warning Triangle Badge (Amber Yellow) -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M81,81 L73,69 A2,2 0 0,1 76,66 L86,66 A2,2 0 0,1 89,69 Z" />
+
+    <!-- Warning Exclamation Mark (Dark Forest Green) -->
+    <path
+        android:fillColor="#0B3520"
+        android:pathData="M80,70 h2 v5 h-2 z M80,76 h2 v2 h-2 z" />
+
+</vector>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian">#0C0F14</color>
+    <color name="surface_glass">#161C24</color>
+    <color name="border_stroke">#26313E</color>
+    <color name="mint_accent">#10B981</color>
+    <color name="amber_warning">#F59E0B</color>
+    <color name="rose_expired">#EF4444</color>
+    <color name="blue_checkout">#3B82F6</color>
+    <color name="white">#FFFFFF</color>
+    <color name="gray">#888888</color>
+    <color name="gray_light">#A1A1AA</color>
+    <color name="chip_background">#1F2937</color>
+</resources>

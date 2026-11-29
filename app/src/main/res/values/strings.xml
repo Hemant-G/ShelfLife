@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">ShelfLife</string>
+    <string name="welcome_subtitle">Never waste food or medicine.\n100% offline &amp; private expiry tracking.</string>
+    <string name="get_started">Get Started</string>
+    <string name="search_hint">Search items by name&#8230;</string>
+    <string name="category_all">All</string>
+    <string name="category_groceries">Groceries</string>
+    <string name="category_pharma">Pharma</string>
+    <string name="category_cosmetics">Cosmetics</string>
+    <string name="category_other">Other</string>
+    <string name="align_expiry_guidance">Align Expiry Date in Frame</string>
+    <string name="confirm_item_details">Confirm Item Details</string>
+    <string name="save_to_shelf">Save to Shelf</string>
+    <string name="rescan_label">Rescan Label</string>
+    <string name="preferences_storage">Preferences &amp; Storage</string>
+    <string name="daily_expiry_alerts">Daily Expiry Alerts</string>
+    <string name="privacy_card_title">100% Offline Mode Active</string>
+    <string name="privacy_card_desc">All items are securely stored locally via Room DB SQLite on your device.</string>
+    <string name="export_csv">Export Data as CSV</string>
+    <string name="clear_database">Clear Local Database</string>
+</resources>
